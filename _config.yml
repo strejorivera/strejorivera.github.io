@@ -2,7 +2,7 @@ title: Sofia Trejo Rivera | Engineering Portfolio
 name: Sofia Trejo Rivera
 description: Engineering projects by Sofia Trejo Rivera, an ECE/CS student at Duke University.
 url: "https://strejorivera.github.io"
-baseurl: "/github.io"
+baseurl: ""
 lang: en
 markdown: kramdown
 collections:
