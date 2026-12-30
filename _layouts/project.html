@@ -18,7 +18,7 @@ layout: default
   {% unless page.show_main_image == false %}
   {% include media.html src=page.main_image alt=page.main_image_alt caption=page.main_image_caption label="Project photograph" placeholder="A closer look at the project" %}
   {% endunless %}
-  <section class="demo-section" aria-labelledby="demo-title">
+  {% unless page.show_demo == false %}<section class="demo-section" aria-labelledby="demo-title">
     <div class="section-heading"><h2 id="demo-title">Demo video</h2><span class="eyebrow">The project in action</span></div>
     {% assign youtube = page.youtube_embed_url | default: '' | strip %}
     {% assign mp4 = page.video_mp4 | default: '' | strip %}
@@ -35,14 +35,12 @@ layout: default
       <div class="video-placeholder"><span class="play-mark" aria-hidden="true">▷</span><h3>Demo video to be added</h3><p>Placeholder · Add a YouTube embed URL or a local MP4 in the project file.</p></div>
     {% endif %}
     {% assign video_description = page.video_description | default: '' | strip %}{% if video_description != '' %}<div class="video-description">{{ video_description | markdownify }}</div>{% endif %}
-  </section>
+  </section>{% endunless %}
   <div class="project-body">{{ content }}</div>
-  {% assign code = page.code_url | default: '' | strip %}{% assign report = page.report_url | default: '' | strip %}{% assign slides = page.slides_url | default: '' | strip %}
-  {% if code != '' or report != '' or slides != '' %}
+  {% assign code = page.code_url | default: '' | strip %}
+  {% if code != '' %}
   <section class="resources"><h2>Project resources</h2><div class="resource-links">
     {% if code != '' %}<a href="{% if code contains '://' %}{{ code | escape }}{% else %}{{ code | relative_url }}{% endif %}">View code ↗</a>{% endif %}
-    {% if report != '' %}<a href="{% if report contains '://' %}{{ report | escape }}{% else %}{{ report | relative_url }}{% endif %}">Read report ↗</a>{% endif %}
-    {% if slides != '' %}<a href="{% if slides contains '://' %}{{ slides | escape }}{% else %}{{ slides | relative_url }}{% endif %}">View slides ↗</a>{% endif %}
   </div></section>{% endif %}
   <a class="text-link closing-link" href="{{ '/' | relative_url }}">← Back to all projects</a>
 </article>

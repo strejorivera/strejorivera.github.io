@@ -1,7 +1,7 @@
 ---
 title: Kinova Arm Cake Decorator
 summary: "A Kinova arm that uses computer vision to locate a cake and a custom dispenser to draw icing designs."
-order: 1
+order: 5
 featured: true
 # Optional metadata: blank fields are hidden.
 course: "ECE 383 — Introduction to Robotics"
@@ -26,24 +26,13 @@ highlight_2_alt: ""
 highlight_3_image: ""
 highlight_3_alt: ""
 code_url: ""
-slides_url: ""
 ---
 
 ## Overview
 
-For our final project, we chose to program a Kinova arm to decorate a cake. Placing icing manually can be tedious and requires a high level of precision to draw circles and straight lines. We use computer vision to identify the cake’s boundaries and then place the desired design—circle, star, or smiley face—at the desired distance from the perimeter of the cake. We made a custom end effector to extrude icing while the robot arm traces the design.
+For our final project, we programmed a Kinova arm to decorate a cake. Computer vision identifies the cake’s boundaries so the arm can place a circle, star, or smiley face at the desired distance from the perimeter. Our team integrated cake detection, simulation, motion planning, and a custom motorized icing dispenser.
 
-## My Contributions
-
-### My individual work
-
-I worked on the design generation, motion planning, and integration of the physical system. I developed the initial motion planning code for positioning the arm and drawing the three designs: circle, star, and smiley face.
-
-Using the computer vision cake geometry data, I added the functionality to center the design on the cake and scale it using the user’s command-line choice of design and inset. For the physical implementation, I incorporated a starting position that would not block the camera and a command for the user to place the dispenser in the arm before closing its gripper.
-
-### Team work
-
-As a team, we brought together computer vision, simulation, design generation, motion planning, and the motorized icing dispenser. The system described below reflects our combined work.
+I worked on design generation, motion planning, and physical integration. I developed the initial positioning and drawing code for all three designs, then used the detected cake geometry to center and scale them based on the user’s chosen design and inset. I also added a starting position that kept the camera’s view clear and a command for the user to place the dispenser in the arm before closing its gripper.
 
 ## Interesting Points
 

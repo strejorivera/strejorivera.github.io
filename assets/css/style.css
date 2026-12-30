@@ -235,6 +235,13 @@ nav a:hover {
   justify-content:center;
 }
 
+/* Keep report figures and their labels visible on opted-in project cards. */
+.project-card .media--contain img {
+  object-fit:contain;
+  padding:16px;
+  background:var(--white);
+}
+
 .card-content h3 {
   font-size:clamp(1.8rem,3vw,2.65rem);
   margin:22px 0 18px;
@@ -498,6 +505,11 @@ nav a:hover {
   margin:26px 0;
 }
 
+.project-body .media--portrait {
+  max-width:360px;
+  margin-inline:auto;
+}
+
 .resources {
   max-width:780px;
   margin:48px auto 0;
@@ -645,4 +657,3 @@ nav a:hover {
     scroll-behavior:auto!important;
   }
 }
-

@@ -21,3 +21,6 @@ exclude:
   - Gemfile.lock
   - vendor
   - scripts
+  # Local source videos; the pages use the smaller browser-compatible MP4 copies.
+  - assets/videos/RecordPlayerVideo.mov
+  - assets/videos/fpga-walking-robot.mov

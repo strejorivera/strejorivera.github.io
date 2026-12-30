@@ -11,7 +11,7 @@ layout: default
   {% assign projects = site.projects | sort: 'order' %}
   {% for project in projects %}
   <article class="project-card">
-    {% include media.html src=project.card_image alt=project.card_image_alt label="Project photograph" placeholder=project.title guidance="Placeholder · Project photo to be added." %}
+    {% include media.html src=project.card_image alt=project.card_image_alt class=project.card_image_class label="Project photograph" placeholder=project.title guidance="Placeholder · Project photo to be added." %}
     <div class="card-content">
       <p class="eyebrow">{% if project.featured %}Featured project{% else %}Project{% endif %} <span aria-hidden="true">/ {{ forloop.index | prepend: '0' }}</span></p>
       <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>

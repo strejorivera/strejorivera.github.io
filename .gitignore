@@ -5,3 +5,7 @@ _site/
 .bundle/
 vendor/
 .DS_Store
+
+# Original video exports stay local; publish the optimized MP4 copies instead.
+assets/videos/RecordPlayerVideo.mov
+assets/videos/fpga-walking-robot.mov
